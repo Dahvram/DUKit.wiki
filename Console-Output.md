@@ -13,5 +13,5 @@ Functions to print to the console with these levels are:
   * print a WARNINGS level message (msg)
 * debug(msg)
   * print a DEBUG level message (msg)
-* test(cond, msg)
-  * test a condition for truth and IF false print the ERRORS level message (msg) to the console
+* test(cond, errmsg, dbgmsg)
+  * test a condition for truth (cond) and IF false print the ERRORS level message (errmsg) to the console with the ex parameter set true and if provided also print the DEBUG level message (dbgmsg) to the console
