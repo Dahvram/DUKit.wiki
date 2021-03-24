@@ -1,7 +1,7 @@
 Welcome to the DUKit wiki!
 
 # Table of Contents
-* [Console Output](https://github.com/Dahvram/DUKit/wiki/Console-Output)
+* [Console Output Utilities](https://github.com/Dahvram/DUKit/wiki/Console-Output)
 * [Simple Utilities](https://github.com/Dahvram/DUKit/wiki/Simple-Utilities)
 * [Color Utilities](https://github.com/Dahvram/DUKit/wiki/Color-Utilities)
 * [Table Utilities](https://github.com/Dahvram/DUKit/wiki/Table-Utilities)
