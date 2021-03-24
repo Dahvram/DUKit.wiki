@@ -2,7 +2,7 @@ Welcome to the DUKit wiki!
 
 # Table of Contents
 * [Console Output](https://github.com/Dahvram/DUKit/wiki/Console-Output)
-* Simple Utilities
+* [Simple Utilities](https://github.com/Dahvram/DUKit/wiki/Simple-Utilities)
 * Color Utilities
 * Table Utilities
 * Slot Auto Detection
