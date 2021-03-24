@@ -1,4 +1,4 @@
-DUKit provides a collection of functions to interact with screen units detected by the **autoDiscoverSlots()** function.
+DUKit provides a collection of functions to interact with screen units detected by the **autoDetectSlots()** function.
 
 The following functions are provided:
 * **screenCount()**
