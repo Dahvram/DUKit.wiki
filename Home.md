@@ -4,7 +4,7 @@ Welcome to the DUKit wiki!
 * [Console Output](https://github.com/Dahvram/DUKit/wiki/Console-Output)
 * [Simple Utilities](https://github.com/Dahvram/DUKit/wiki/Simple-Utilities)
 * [Color Utilities](https://github.com/Dahvram/DUKit/wiki/Color-Utilities)
-* Table Utilities
+* [Table Utilities](https://github.com/Dahvram/DUKit/wiki/Table-Utilities)
 * Slot Auto Detection
 * Container Unit Support
 * Door Unit Support
