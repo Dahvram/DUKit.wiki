@@ -7,7 +7,7 @@ Welcome to the DUKit wiki!
 * [Table Utilities](https://github.com/Dahvram/DUKit/wiki/Table-Utilities)
 * [Slot Auto Detection](https://github.com/Dahvram/DUKit/wiki/Slot-Auto-Detection)
 * [Container Unit Support](https://github.com/Dahvram/DUKit/wiki/Container-Unit-Support)
-* Door Unit Support
-* Light Unit Support
-* Screen Unit Support
-* Sign Unit Support
+* [Door Unit Support](https://github.com/Dahvram/DUKit/wiki/Door-Unit-Support)
+* [Light Unit Support](https://github.com/Dahvram/DUKit/wiki/Light-Unit-Support)
+* [Screen Unit Support](https://github.com/Dahvram/DUKit/wiki/Screen-Unit-Support)
+* [Sign Unit Support](https://github.com/Dahvram/DUKit/wiki/Sign-Unit-Support)
