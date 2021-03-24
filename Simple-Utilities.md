@@ -1,12 +1,12 @@
 DUKit provides a number of simple utility functions to assist in lua script programming.
 
-* getPlayerName()
+* **getPlayerName()**
   * Get the name of the player that started the programming board
-* round(n, places)
+* **round(n, places)**
   * Round the number (n) to a value with the specific number of places (places)
-* toInt(n)
+* **toInt(n)**
   * Convert the parameter (n) to a number floored to the nearest smaller whole number
-* toNum(n)
+* **toNum(n)**
   * Convert the parameter (n) to a number
-* toStr(n)
+* **toStr(n)**
   * Convert the parameter (n) to a string
