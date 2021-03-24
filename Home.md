@@ -5,7 +5,7 @@ Welcome to the DUKit wiki!
 * [Simple Utilities](https://github.com/Dahvram/DUKit/wiki/Simple-Utilities)
 * [Color Utilities](https://github.com/Dahvram/DUKit/wiki/Color-Utilities)
 * [Table Utilities](https://github.com/Dahvram/DUKit/wiki/Table-Utilities)
-* Slot Auto Detection
+* [Slot Auto Detection](https://github.com/Dahvram/DUKit/wiki/Slot-Auto-Detection)
 * Container Unit Support
 * Door Unit Support
 * Light Unit Support
